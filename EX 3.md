@@ -1,10 +1,10 @@
-# Journal – JavaScript Experiment Lab
+# Journal – Student Record Explorer
 
 **Date: 20 December 2026**
 
 ### Today's Work
 
-Today, I successfully completed my JavaScript Experiment Lab project titled **Student Record Explorer**.
+Today, I successfully completed my project titled **Student Record Explorer**.
 
 ### 1. Project Development
 
@@ -39,17 +39,13 @@ I opened the project in Google Chrome and tested the website locally.
 
 ### 4. GitHub Deployment
 
-I completed the following steps:
-
 1. Created a GitHub repository.
 2. Uploaded all four project files.
 3. Committed the changes.
 4. Configured GitHub Pages.
-5. Published the website successfully.
+5. Successfully published the website.
 
 ### 5. Live Project Link
-
-**Student Record Explorer:**
 
 https://anusree-4.github.io/javascript-experiment-lab/
 
