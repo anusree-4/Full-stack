@@ -4,53 +4,57 @@
 
 ### Today's Work
 
-Today, I successfully completed my JavaScript Experiment Lab project, titled **Student Record Explorer**.
+Today, I successfully completed my JavaScript Experiment Lab project titled **Student Record Explorer**.
 
-I started by creating a project folder in Visual Studio Code and created four files:
+### 1. Project Development
+
+I created a project folder in Visual Studio Code and created four files:
 
 1. index.html
 2. style.css
 3. script.js
 4. README.md
 
-### Implementation
+### 2. Implementation
 
-I wrote the HTML code to create the website structure and CSS code to design the user interface.
+I used HTML, CSS and JavaScript to develop the application.
 
-Using JavaScript, I implemented the following features:
+The features implemented include:
 
 - Adding student records.
 - Searching students by name or subject.
 - Deleting student records.
-- Calculating the total number of students.
+- Calculating total students.
 - Calculating average marks.
 - Finding the highest mark.
 - Assigning grades based on marks.
 - Exporting student records as JSON.
-- Importing student records from JSON files.
+- Importing JSON files.
 - Validating imported files.
-- Resetting sample student data.
+- Resetting sample data.
 
-### Testing
+### 3. Testing
 
-I opened the HTML file in Google Chrome and tested the website locally to check its functionality.
+I opened the project in Google Chrome and tested the website locally.
 
-### GitHub Deployment
+### 4. GitHub Deployment
 
-After completing the development, I:
+I completed the following steps:
 
-1. Created a GitHub repository named `javascript-experiment-lab`.
+1. Created a GitHub repository.
 2. Uploaded all four project files.
 3. Committed the changes.
-4. Opened Settings → Pages.
-5. Selected Deploy from a branch.
-6. Selected the main branch and root folder.
-7. Enabled GitHub Pages.
+4. Configured GitHub Pages.
+5. Published the website successfully.
 
-Finally, I successfully published my website using GitHub Pages.
+### 5. Live Project Link
+
+**Student Record Explorer:**
+
+https://anusree-4.github.io/javascript-experiment-lab/
 
 ### Today's Achievement
 
-I learned how to create a web application using HTML, CSS and JavaScript, organize project files in VS Code, use GitHub repositories and deploy a website online using GitHub Pages.
+I learned how to develop a web application using HTML, CSS and JavaScript, organize files in VS Code, upload projects to GitHub and deploy a website using GitHub Pages.
 
-**Project Status:** Successfully developed and published.
+**Project Status: Successfully developed and published.**
